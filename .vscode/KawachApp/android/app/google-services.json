@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "676884559250",
+    "project_id": "kawach-nirbhayax",
+    "storage_bucket": "kawach-nirbhayax.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:676884559250:android:c4f5f40a32308aa512bd4b",
+        "android_client_info": {
+          "package_name": "com.kawachapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5Ap3C-svR0XmYQ8_-feT3b3x69v4ZlSM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
